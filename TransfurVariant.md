@@ -18,7 +18,7 @@ When the player is transfurred into this variant, they will:
 # Transfur Variant Builder Properties
 * `faction(LatexType)` - Specifies the player's alignment, default: `LatexType.NEUTRAL`. See [LatexType](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/LatexType)
 * `jumpStrength(float)` - Multiplies the player's jump height, default: 1.0
-* `breatheMode(BreatheMode)/gills()` - Specifies how the player breathes. See [BreatheMode](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/BreatheMode)
+* `breatheMode(BreatheMode)/gills()` - Specifies how the player breathes. See [BreatheMode](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/TransfurVariant#breathemode)
 * `reducedFall()` - The player will take less fall damage
 * `canClimb()` - The player can climb walls, ignore cobwebs
 * `scares(Class<E>)` - Adds to a list of entities the player scares away
@@ -32,6 +32,17 @@ When the player is transfurred into this variant, they will:
 * `cameraZOffset(float)` - How far the player's camera is offset from the center, default: 0.0
 * `sound(ResourceLocation)` - What sound plays when they are transfurred, default: "changed:poison"
 * `addAbility(Supplier<AbstractAbility>)` - Adds an ability the player can use. See [AbstractAbility](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/AbstractAbility)
+
+## BreatheMode
+
+`TransfurVariant.BreatheMode` is an enum that describes how an entity breathes, and has the following values:
+* `NORMAL` - Vanilla player breathing behavior
+* `WEAK` - Player holds less air in water
+* `STRONG` - Player holds more air in water
+* `WATER` - Player can only breathe water
+* `ANY` - Player can breathe both air and water
+
+If the player's `BreatheMode` can breathe water, they will have the aqua affinity effect (underwater mining speed).
 
 # Registration
 Transfur variants are game objects like items/entities/blocks. They must be registered to the `changed:latex_variant` registry key, accessible with `ChangedRegistry.TRANSFUR_VARIANT`. It's recommended to use Forge's `DeferredRegister` to handle registering your variants, accessible with `ChangedRegistry.TRANSFUR_VARIANT.createDeferred(modId)`.
