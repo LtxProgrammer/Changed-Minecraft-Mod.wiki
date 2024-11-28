@@ -18,7 +18,7 @@ When the player is transfurred into this variant, they will:
 # Transfur Variant Builder Properties
 * `faction(LatexType)` - Specifies the player's alignment, default: `LatexType.NEUTRAL`. See [LatexType](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/LatexType)
 * `jumpStrength(float)` - Multiplies the player's jump height, default: 1.0
-* `breatheMode(BreatheMode)/gills()` - Specifies how the player breathes. See [BreatheMode](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/TransfurVariant#breathemode)
+* `breatheMode(BreatheMode)/gills()` - Specifies how the player breathes. See [BreatheMode](#breathe-mode)
 * `reducedFall()` - The player will take less fall damage
 * `canClimb()` - The player can climb walls, ignore cobwebs
 * `scares(Class<E>)` - Adds to a list of entities the player scares away
@@ -26,14 +26,14 @@ When the player is transfurred into this variant, they will:
 * `glide()` - The player has wings and can creative fly (nerfed), and can fall fly (elytra)
 * `extraJumps(int)/doubleJump()` - How many times the player can jump mid-air, default: 0
 * `transfurMode(TransfurMode)/absorbing()/replicating()` - How the player transfur other entities. See [TransfurMode](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/TransfurMode)
-* `visionType(VisionType)/nightVision()` - How the player sees, See [VisionType](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/VisionType)
+* `visionType(VisionType)/nightVision()` - How the player sees, See [VisionType](#vision-type)
 * `noLegs()/quadrupedal()` - What kind of armor the player can wear. See [AbdomenArmor](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/AbdomenArmor), [QuadrupedalArmor](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/QuadrupedalArmor)
 * `itemuseMode(UseItemMode)/disableItems()/holdItemsInMouth()` - How the player interacts with their items. See [UseItemMode](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/UseItemMode)
 * `cameraZOffset(float)` - How far the player's camera is offset from the center, default: 0.0
 * `sound(ResourceLocation)` - What sound plays when they are transfurred, default: "changed:poison"
 * `addAbility(Supplier<AbstractAbility>)` - Adds an ability the player can use. See [AbstractAbility](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/AbstractAbility)
 
-## BreatheMode
+## Breathe Mode
 
 `TransfurVariant.BreatheMode` is an enum that describes how an entity breathes, and has the following values:
 * `NORMAL` - Vanilla player breathing behavior
@@ -43,6 +43,14 @@ When the player is transfurred into this variant, they will:
 * `ANY` - Player can breathe both air and water
 
 If the player's `BreatheMode` can breathe water, they will have the aqua affinity effect (underwater mining speed).
+
+## Vision Type
+
+`VisionType` is an enum that describes how an entity sees, and has the following values:
+* `NORMAL` - Vanilla eyesight, with no additional effects
+* `NIGHT_VISION` - Player can see in the dark, and gives the night vision effect
+* `BLIND` - Player cannot see well, and gives the blindness effect
+* `REDUCED` - Player has overlay effect on their screen, with no additional effects
 
 # Registration
 Transfur variants are game objects like items/entities/blocks. They must be registered to the `changed:latex_variant` registry key, accessible with `ChangedRegistry.TRANSFUR_VARIANT`. It's recommended to use Forge's `DeferredRegister` to handle registering your variants, accessible with `ChangedRegistry.TRANSFUR_VARIANT.createDeferred(modId)`.
