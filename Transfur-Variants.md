@@ -32,7 +32,7 @@ When the player is transfurred into this variant, they will:
 * `extraJumps(int)/doubleJump()` - How many times the player can jump mid-air, default: 0
 * `transfurMode(TransfurMode)/absorbing()/replicating()` - How the player transfur other entities. See [TransfurMode](#transfur-mode)
 * `visionType(VisionType)/nightVision()` - How the player sees, See [VisionType](#vision-type)
-* `noLegs()/quadrupedal()` - What kind of armor the player can wear. See [AbdomenArmor](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/AbdomenArmor), [QuadrupedalArmor](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/QuadrupedalArmor)
+* `noLegs()/quadrupedal()` - What kind of armor the player can wear. See [Armor Types](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/armor-types)
 * `itemuseMode(UseItemMode)/disableItems()/holdItemsInMouth()` - How the player interacts with their items. See [UseItemMode](#use-item-mode)
 * `cameraZOffset(float)` - How far the player's camera is offset from the center, default: 0.0
 * `sound(ResourceLocation)` - What sound plays when they are transfurred, default: "changed:poison"
