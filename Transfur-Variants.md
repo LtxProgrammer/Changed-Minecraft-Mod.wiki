@@ -56,7 +56,7 @@ If the player's `BreatheMode` can breathe water, they will have the aqua affinit
 Transfur variants are game objects like items/entities/blocks. They must be registered to the `changed:latex_variant` registry key, accessible with `ChangedRegistry.TRANSFUR_VARIANT`. It's recommended to use Forge's `DeferredRegister` to handle registering your variants, accessible with `ChangedRegistry.TRANSFUR_VARIANT.createDeferred(modId)`.
 
 # Checking for Transfur Variant
-Since knowing if and what the player is transfurred as, there are some helper functions to work with.
+Since we need to know what the player is transfurred as a lot, there are some helper functions to work with.
 
 ```java
 // Returns the player's transfur variant, or null
