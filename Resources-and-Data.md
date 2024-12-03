@@ -2,9 +2,53 @@
 
 Changed has a lot of customizable content, that can be modified with resource and data packs. This page outlines the various non-vanilla assets Changed looks for.
 
+# Resources
+Can be modified with client resourcepacks.
+
+## Animations
+Define an animation that players/latexes can use in-game. Found in `yourModId/animation_definitions`.
+
+See [Animations](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/Transfur-Variants) for a full description.
+
 # Data
+Can be modified in world datapacks.
+
+## Latex Fusions
+Define which latexes can fuse with other latexes (or mob) into a new latex. They're automatically found and added on launch, no code required.
+Found in `yourModId/latex_fusions`. The name is irrelevant in-game, but must end in `.json`
+
+```json
+{
+  "fusion": "result variant",
+
+  "variant": "first variant",
+  "otherVariant": "second variant"
+}
+```
+
+OR
+
+```json
+{
+  "fusion": "result variant",
+
+  "variant": "first variant",
+  "mob": "entity class"
+}
+```
+
+**Full Example:**
+```json
+{
+  "fusion": "changed:form_latex_shark/male",
+
+  "variant": "changed:form_latex_shark",
+  "mob": "net.ltxprogrammer.changed.entity.beast.Shark"
+}
+```
 
 ## Registry Tags
+Standard registry tags, similar to vanilla tags
 
 ### TransfurVariants
 Found in `changed/tags/changed/latex_variant`.
