@@ -36,7 +36,7 @@ When the player is transfurred into this variant, they will:
 * `itemuseMode(UseItemMode)/disableItems()/holdItemsInMouth()` - How the player interacts with their items. See [UseItemMode](#use-item-mode)
 * `cameraZOffset(float)` - How far the player's camera is offset from the center, default: 0.0
 * `sound(ResourceLocation)` - What sound plays when they are transfurred, default: "changed:poison"
-* `addAbility(Supplier<AbstractAbility>)` - Adds an ability the player can use. See [AbstractAbility](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/AbstractAbility)
+* `addAbility(Supplier<AbstractAbility>)` - Adds an ability the player can use. See [AbstractAbility](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/Variant-Abilities)
 
 ## Breathe Mode
 
