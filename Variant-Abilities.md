@@ -78,3 +78,15 @@ The player will now have an instance of `MyAbilityInstance` that saves with them
 # Registration
 
 Abilities are registered objects, akin to variants. They should be added to the ChangedRegistry.ABILITY ("changed:ability") registry.
+
+# Checking for Abilities
+
+`AbstractAbility` has two static functions to help get entity abilities (player/latex).
+
+```java
+// Returns the player's summon sharks ability instance if present, or else null
+AbstractAbility.getAbilityInstance(player, ChangedAbilities.SUMMON_SHARKS);
+
+// Returns an optional wrapping the player's slither ability instance, or else empty
+AbstractAbility.getAbilityInstanceSafe(player, ChangedAbilities.SLITHER);
+```
