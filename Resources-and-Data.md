@@ -8,7 +8,7 @@ Can be modified with client resourcepacks.
 ## Animations
 Define an animation that players/latexes can use in-game. Found in `yourModId/animation_definitions`.
 
-See [Animations](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/Transfur-Variants) for a full description.
+See [Animations](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/Animations) for a full description.
 
 # Data
 Can be modified in world datapacks.
