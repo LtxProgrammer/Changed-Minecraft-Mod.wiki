@@ -29,10 +29,11 @@ Upon the decision to release the new content, the development branch will be mer
 ## Feature Branches
 If content intended for a future version other than the next is to be worked on, it will need its own branch. (i.e. `0.14.1` is released, `0.15.0` is next; content for `0.16.0` should have a branch called `0.16-features`).
 
-Feature branches will be merged then deleted when its' previous version is released. Because of this, contributors should not create long-term pull requests targeting feature branches but rather smaller pieces as they're worked on.
+Feature branches will be merged then deleted when its previous version is released. Because of this, contributors should not create long-term pull requests targeting feature branches but rather smaller pieces as they're worked on.
 
 Long-term pull requests targeting the current development branch will be fine, as that branch will not be deleted.
 
 ## Targeted Minecraft Versions
 The following is a list of Minecraft versions currently tracked in development:
 * 1.18.2 - Forge 40.2.4
+* 1.20.1 - Forge 47.4.0
