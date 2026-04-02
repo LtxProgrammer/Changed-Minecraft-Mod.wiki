@@ -47,6 +47,12 @@ OR
 }
 ```
 
+## Accessory Entities
+Define which entities have which accessory slot types. Found in `yourModId/accessories/entities`.
+
+See [Accessories](https://github.com/LtxProgrammer/Changed-Minecraft-Mod/wiki/Accessories) for a full description.
+
+
 ## Registry Tags
 Standard registry tags, similar to vanilla tags
 
